@@ -1,0 +1,41 @@
+x-runtipi:
+  schema_version: 2
+services:
+  cloudreve:
+    image: cloudreve/cloudreve:4.19.1
+    restart: unless-stopped
+    ports:
+      - ${CLOUDREVE_ARIA_PORT}:6888/tcp
+      - ${CLOUDREVE_ARIA_PORT}:6888/udp
+    volumes:
+      - ${APP_DATA_DIR}/cloudreve_data:/cloudreve/data
+    environment:
+      - CR_CONF_Database.Type=postgres
+      - CR_CONF_Database.Host=postgresql
+      - CR_CONF_Database.User=cloudreve
+      - CR_CONF_Database.Name=cloudreve
+      - CR_CONF_Database.Port=5432
+      - CR_CONF_Redis.Server=redis:6379
+    depends_on:
+      postgresql:
+        condition: service_started
+      redis:
+        condition: service_started
+    x-runtipi:
+      internal_port: "5212"
+      is_main: true
+  postgresql:
+    image: postgres:17
+    restart: unless-stopped
+    volumes:
+      - ${APP_DATA_DIR}/database:/var/lib/postgresql/data
+    environment:
+      - POSTGRES_USER=cloudreve
+      - POSTGRES_DB=cloudreve
+      - POSTGRES_HOST_AUTH_METHOD=trust
+  redis:
+    image: redis:latest
+    restart: unless-stopped
+    volumes:
+      - ${APP_DATA_DIR}/redis:/data
+

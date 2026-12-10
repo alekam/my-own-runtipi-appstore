@@ -1,0 +1,38 @@
+{
+  "id": "cloudreve",
+  "name": "Cloudreve",
+  "available": true,
+  "port": 80,
+  "categories": [
+    "development"
+  ],
+  "description": "Self-hosted file management system with multi-cloud support.",
+  "short_desc": "Self-hosted file management and sharing system, supports multiple storage providers",
+  "author": "Cloudreve",
+  "source": "https://github.com/cloudreve/cloudreve",
+  "website": "https://cloudreve.org/",
+  "exposable": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "tipi_version": 1,
+  "version": "4.19.1",
+  "dynamic_config": true,
+  "deprecated": false,
+  "force_expose": false,
+  "generate_vapid_keys": false,
+  "form_fields": [
+    {
+      "type": "number",
+      "label": "Araia port number",
+      "default": 6888,
+      "placeholder": 6888,
+      "required": false,
+      "env_variable": "CLOUDREVE_ARIA_PORT"
+    }
+  ],
+  "created_at": 1795686051472,
+  "updated_at": 1795686051472,
+  "force_pull": false
+}
