@@ -1,0 +1,29 @@
+{
+  "id": "bark-server",
+  "name": "Bark",
+  "available": true,
+  "categories": [
+    "development"
+  ],
+  "description": "Bark is a push notification tool app. It's free, simple, and secure, leveraging APNs without draining device battery. Bark supports many advanced features of iOS notifications, including notification grouping, custom push icons, sounds, time-sensitive notifications, critical alerts, and more.",
+  "short_desc": "A privacy-focused, secure and controllable custom notification push tool.",
+  "author": "Finb",
+  "source": "https://github.com/Finb/bark-server",
+  "website": "https://bark.day.app/",
+  "exposable": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "tipi_version": 1,
+  "version": "1.0.0",
+  "dynamic_config": true,
+  "deprecated": false,
+  "force_expose": false,
+  "generate_vapid_keys": false,
+  "form_fields": [],
+  "https": false,
+  "created_at": 1796477649430,
+  "updated_at": 1796477649430,
+  "force_pull": false
+}
