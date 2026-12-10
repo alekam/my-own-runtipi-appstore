@@ -27,7 +27,7 @@
       "type": "number",
       "label": "Araia port number",
       "default": 6888,
-      "placeholder": 6888,
+      "placeholder": "6888",
       "required": false,
       "env_variable": "CLOUDREVE_ARIA_PORT"
     }
