@@ -2,7 +2,7 @@
   "id": "cloudreve",
   "name": "Cloudreve",
   "available": true,
-  "port": 80,
+  "port": 5212,
   "categories": [
     "development"
   ],
