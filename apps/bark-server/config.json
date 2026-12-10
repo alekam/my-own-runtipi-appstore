@@ -16,13 +16,12 @@
     "arm64"
   ],
   "tipi_version": 1,
-  "version": "1.0.0",
+  "version": "2.4.0",
   "dynamic_config": true,
   "deprecated": false,
   "force_expose": false,
   "generate_vapid_keys": false,
   "form_fields": [],
-  "https": false,
   "created_at": 1796477649430,
   "updated_at": 1796477649430,
   "force_pull": false
