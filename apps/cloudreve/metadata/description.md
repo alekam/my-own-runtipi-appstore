@@ -1,5 +1,5 @@
 
-# cloudreve
+# Cloudreve
 
 
 [Homepage](https://cloudreve.org/) • [Try it](https://demo.cloudreve.org/) • [Discussion](https://github.com/cloudreve/cloudreve/discussions) • [Documents](https://docs.cloudreve.org/) • [Download](https://github.com/cloudreve/cloudreve/releases) • [Telegram](https://t.me/cloudreve_official) • [Discord](https://discord.com/invite/WTpMFpZT76)
