@@ -2,7 +2,7 @@ x-runtipi:
   schema_version: 2
 services:
   cloudreve:
-    image: cloudreve/cloudreve:4.19.1
+    image: cloudreve/cloudreve:4.20.0
     restart: unless-stopped
     ports:
       - ${CLOUDREVE_ARIA_PORT}:6888/tcp
@@ -18,7 +18,7 @@ services:
       - CR_CONF_Redis.Server=redis:6379
     depends_on:
       postgresql:
-        condition: service_started
+        condition: service_completed_successfully
       redis:
         condition: service_started
     x-runtipi:

@@ -33,3 +33,4 @@ For detailed instructions on creating your own app store, please refer to the of
 [Create Your Own App Store Guide](https://runtipi.io/docs/guides/create-your-own-app-store)
 [Creating a dynamic compose file](https://runtipi.io/docs/guides/dynamic-compose-guide)
 [Dynamic Compose Reference](https://runtipi.io/docs/reference/dynamic-compose)
+[Details of all options available in config.json](https://runtipi.io/docs/reference/config-json)

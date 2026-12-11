@@ -4,7 +4,8 @@
   "available": true,
   "port": 5212,
   "categories": [
-    "development"
+    "data",
+    "utilities"
   ],
   "description": "Self-hosted file management system with multi-cloud support.",
   "short_desc": "Self-hosted file management and sharing system, supports multiple storage providers",
