@@ -1,0 +1,57 @@
+{
+  "id": "oidc-debugger",
+  "name": "oidc-debugger",
+  "available": true,
+  "port": 80,
+  "categories": [
+    "development"
+  ],
+  "description": "OpenID Connect provider debugger",
+  "short_desc": "OpenID Connect provider debugger",
+  "author": "Thomas Leplus",
+  "source": "https://github.com/leplusorg/openid-connect-provider-debugger",
+  "website": "https://www.leplus.org/",
+  "exposable": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "tipi_version": 1,
+  "version": "1.0.0",
+  "dynamic_config": true,
+  "deprecated": false,
+  "force_expose": false,
+  "generate_vapid_keys": false,
+  "form_fields": [
+    {
+      "type": "text",
+      "label": "oidc_client_id",
+      "required": true,
+      "env_variable": "OIDC_CLIENT_ID"
+    },
+    {
+      "type": "text",
+      "label": "oidc_client_secret",
+      "required": true,
+      "env_variable": "OIDC_CLIENT_SECRET"
+    },
+    {
+      "type": "text",
+      "label": "oidc_discovery",
+      "placeholder": "https://example.com/.well-known/openid-configuration",
+      "required": true,
+      "env_variable": "OIDC_DISCOVERY"
+    },
+    {
+      "type": "text",
+      "label": "oidc_scope",
+      "placeholder": "openid profile groups",
+      "required": false,
+      "default": "openid profile groups",
+      "env_variable": "OIDC_SCOPE"
+    }
+  ],
+  "created_at": 1796131072968,
+  "updated_at": 1796131072968,
+  "force_pull": false
+}

@@ -1,0 +1,15 @@
+x-runtipi:
+  schema_version: 2
+services:
+  oidc-debugger:
+    image: leplusorg/openid-connect-provider-debugger:sha-a1c9bc5
+    environment:
+      - oidc_client_id=${OIDC_CLIENT_ID}
+      - oidc_client_secret=${OIDC_CLIENT_SECRET}
+      - oidc_discovery=${OIDC_DISCOVERY}
+      - oidc_redirect_uri=${APP_PROTOCOL}://${APP_DOMAIN}/login
+      - oidc_scope=openid profile groups
+    x-runtipi:
+      internal_port: 80
+      is_main: true
+
