@@ -3,8 +3,8 @@
   "name": "LLDAP",
   "available": true,
   "categories": [
-    "Utilities",
-    "Security"
+    "utilities",
+    "security"
   ],
   "description": "Light LDAP implementation for authentication",
   "short_desc": "Light LDAP implementation for authentication",

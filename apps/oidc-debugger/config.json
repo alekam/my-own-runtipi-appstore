@@ -5,7 +5,7 @@
   "port": 80,
   "categories": [
     "development",
-    "Utilities"
+    "utilities"
   ],
   "description": "OpenID Connect provider debugger",
   "short_desc": "OpenID Connect provider debugger",
