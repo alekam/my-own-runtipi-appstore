@@ -1,0 +1,55 @@
+{
+  "id": "lldap",
+  "name": "LLDAP",
+  "available": true,
+  "categories": [
+    "Utilities",
+    "Security"
+  ],
+  "description": "Light LDAP implementation for authentication",
+  "short_desc": "Light LDAP implementation for authentication",
+  "author": "LLDAP",
+  "source": "https://github.com/lldap/lldap",
+  "website": "https://github.com/lldap/lldap",
+  "exposable": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "tipi_version": 1,
+  "version": "0.6.4",
+  "dynamic_config": true,
+  "deprecated": false,
+  "force_expose": false,
+  "generate_vapid_keys": false,
+  "form_fields": [
+    {
+      "type": "text",
+      "label": "LLDAP_JWT_SECRET",
+      "required": true,
+      "env_variable": "LLDAP_JWT_SECRET"
+    },
+    {
+      "type": "text",
+      "label": "LLDAP_KEY_SEED",
+      "required": true,
+      "env_variable": "LLDAP_KEY_SEED"
+    },
+    {
+      "type": "text",
+      "label": "LLDAP_LDAP_BASE_DN",
+      "placeholder": "dc=example,dc=com",
+      "required": true,
+      "env_variable": "LLDAP_LDAP_BASE_DN"
+    },
+    {
+      "type": "text",
+      "label": "LLDAP_LDAP_USER_PASS",
+      "required": true,
+      "env_variable": "LLDAP_LDAP_USER_PASS"
+    }
+  ],
+  "created_at": 1794325765986,
+  "updated_at": 1794325765986,
+  "force_pull": false
+}

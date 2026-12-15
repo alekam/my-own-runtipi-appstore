@@ -1,0 +1,22 @@
+x-runtipi:
+  schema_version: 2
+services:
+  lldap:
+    image: lldap/lldap:v0.6.4
+    ports:
+      - 3890:3890/tcp
+      - 3890:3890/udp
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      - UID=1000
+      - GID=1000
+      - TZ=${TZ}
+      - LLDAP_JWT_SECRET=${LLDAP_JWT_SECRET}
+      - LLDAP_KEY_SEED=${LLDAP_KEY_SEED}
+      - LLDAP_LDAP_BASE_DN=${LLDAP_LDAP_BASE_DN}
+      - LLDAP_LDAP_USER_PASS=${LLDAP_LDAP_USER_PASS}
+    x-runtipi:
+      internal_port: "17170"
+      is_main: true
+
