@@ -1,0 +1,20 @@
+x-runtipi:
+  schema_version: 2
+services:
+  cooler-control:
+    image: coolercontrol/coolercontrold:5.2.0
+    volumes:
+      - ${APP_DATA_DIR}/config:/etc/coolercontrol
+      - /sys/class/hwmon:/sys/class/hwmon
+      - /etc/sensors3.conf:/etc/sensors3.conf:ro,z
+      - /etc/sensors.d/:/etc/sensors.d/:ro,z
+      - /var/run/dbus/system_bus_socket:/var/run/dbus/system_bus_socket:ro
+      - /dev/port:/dev/port
+    environment:
+      - CC_DBUS=ON
+      - CC_SERVICE_MANAGER=OFF
+    privileged: true
+    x-runtipi:
+      internal_port: "11987"
+      is_main: true
+

@@ -1,0 +1,28 @@
+{
+  "id": "cooler-control",
+  "name": "cooler-control",
+  "available": true,
+  "categories": [
+    "development"
+  ],
+  "description": "Powerful cooling control and monitoring for Linux",
+  "short_desc": "Powerful cooling control and monitoring for Linux",
+  "author": "CoolerControl",
+  "source": "https://gitlab.com/coolercontrol/coolercontrol",
+  "website": "https://docs.coolercontrol.org/",
+  "exposable": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "tipi_version": 1,
+  "version": "5.2.0",
+  "dynamic_config": true,
+  "deprecated": false,
+  "force_expose": false,
+  "generate_vapid_keys": false,
+  "form_fields": [],
+  "created_at": 1791373912996,
+  "updated_at": 1791373912996,
+  "force_pull": false
+}
