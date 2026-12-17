@@ -1,0 +1,20 @@
+x-runtipi:
+  schema_version: 2
+services:
+  ludash:
+    image: ghcr.io/theduffman85/linux-update-dashboard:2026.12.13
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      - LUDASH_ENCRYPTION_KEY=${LUDASH_ENCRYPTION_KEY}
+      - LUDASH_BASE_URL=${APP_PROTOCOL}://${APP_DOMAIN}
+      - LUDASH_DB_PATH=/data/dashboard.db
+      - TZ=${TZ}
+      - NODE_ENV=production
+      - LUDASH_TRUST_PROXY=true
+      # - LUDASH_LOG_LEVEL=debug
+      - LUDASH_MAX_CONCURRENT_CONNECTIONS=3
+    x-runtipi:
+      internal_port: "3001"
+      is_main: true
+

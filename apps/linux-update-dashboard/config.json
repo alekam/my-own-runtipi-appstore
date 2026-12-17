@@ -1,0 +1,35 @@
+{
+  "id": "linux-update-dashboard",
+  "name": "Linux Update Dashboard",
+  "available": true,
+  "categories": [
+    "utilities"
+  ],
+  "description": "A self-hosted web app for managing Linux package updates and container updates across multiple servers. Connect via SSH, check for updates, and apply them from a single dashboard in your browser.",
+  "short_desc": "A self-hosted web app for managing Linux and FreeBSD package updates across multiple servers. Connect over SSH, check for updates, and apply maintenance from one browser dashboard.",
+  "author": "TheDuffman85",
+  "source": "https://github.com/TheDuffman85/linux-update-dashboard",
+  "website": "",
+  "exposable": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "tipi_version": 1,
+  "version": "2026.12.13",
+  "dynamic_config": true,
+  "deprecated": false,
+  "force_expose": false,
+  "generate_vapid_keys": false,
+  "form_fields": [
+    {
+      "type": "text",
+      "label": "LUDASH_ENCRYPTION_KEY",
+      "required": true,
+      "env_variable": "LUDASH_ENCRYPTION_KEY"
+    }
+  ],
+  "created_at": 1796128856863,
+  "updated_at": 1796128856863,
+  "force_pull": false
+}
