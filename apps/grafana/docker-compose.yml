@@ -1,3 +1,5 @@
+x-runtipi:
+  schema_version: 2
 services:
   grafana:
     container_name: grafana
