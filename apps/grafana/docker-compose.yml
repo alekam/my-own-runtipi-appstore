@@ -1,0 +1,14 @@
+services:
+  grafana:
+    container_name: grafana
+    image: grafana/grafana:13.3
+    volumes:
+      - ${APP_DATA_DIR}/data/grafana:/var/lib/grafana
+      - ${APP_DATA_DIR}/data/config:/etc/grafana
+    environment:
+      GF_LOG_MODE: console
+    # expose:
+    #   - 3000
+    x-runtipi:
+      internal_port: "3000"
+      is_main: true
