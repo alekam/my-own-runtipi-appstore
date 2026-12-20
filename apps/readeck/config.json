@@ -1,0 +1,28 @@
+{
+  "id": "readeck",
+  "name": "Readeck",
+  "available": true,
+  "categories": [
+    "data"
+  ],
+  "description": "Readeck helps you keep all that web content you’ll want to revisit in an hour, tomorrow, or in 20 years.",
+  "short_desc": "Readeck is a simple web application that lets you save the precious readable content of web pages you like and want to keep forever.",
+  "author": "olivier",
+  "source": "https://codeberg.org/readeck/readeck",
+  "website": "https://readeck.org/",
+  "exposable": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "tipi_version": 1,
+  "version": "0.23.6",
+  "dynamic_config": true,
+  "deprecated": false,
+  "force_expose": false,
+  "generate_vapid_keys": false,
+  "form_fields": [],
+  "created_at": 1793802670606,
+  "updated_at": 1793802670606,
+  "force_pull": false
+}
