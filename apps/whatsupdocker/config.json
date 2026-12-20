@@ -1,0 +1,29 @@
+{
+  "id": "whatsupdocker",
+  "name": "whatsupdocker",
+  "available": true,
+  "port": 80,
+  "categories": [
+    "utilities"
+  ],
+  "description": "Keep your containers up-to-date across any orchestrator, automatically and effortlessly.",
+  "short_desc": "Keep your containers up-to-date across any orchestrator, automatically and effortlessly.",
+  "author": "fmartinou",
+  "source": "https://github.com/getwud/wud",
+  "website": "https://getwud.app/",
+  "exposable": true,
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "tipi_version": 1,
+  "version": "9.7.0",
+  "dynamic_config": true,
+  "deprecated": false,
+  "force_expose": false,
+  "generate_vapid_keys": false,
+  "form_fields": [],
+  "created_at": 1793797117858,
+  "updated_at": 1793797117858,
+  "force_pull": false
+}
